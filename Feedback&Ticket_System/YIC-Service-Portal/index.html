@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="YIC Insights - service and analytics portal for Yanbu Industrial College">
+  <meta name="referrer" content="same-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>YIC Insights | Yanbu Industrial College</title>
+  <link rel="icon" href="assets/img/logo.jpeg">
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#/dashboard" id="skip-link">Skip to main content</a>
+
+  <!-- Public layout: login and register -->
+  <div id="auth-layout" class="auth-layout" hidden>
+    <aside class="auth-hero" aria-label="About YIC Insights">
+      <img class="auth-hero__logo" src="assets/img/logo.jpeg" alt="Royal Commission for Jubail and Yanbu logo">
+      <h2>YIC Insights</h2>
+      <p>One portal for student feedback and IT support, with live analytics for decision makers.</p>
+      <ul>
+        <li>Rate campus services</li>
+        <li>Report and track IT support tickets</li>
+        <li>Explore data dashboards</li>
+      </ul>
+    </aside>
+    <main class="auth-panel" id="auth-view" tabindex="-1" aria-live="polite"></main>
+  </div>
+
+  <!-- Authenticated layout -->
+  <div id="app-layout" class="app-layout" hidden>
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <img class="brand__logo" src="assets/img/logo.jpeg" alt="">
+        <div>
+          <div class="brand__name">YIC Insights</div>
+          <div class="brand__sub">Yanbu Industrial College</div>
+        </div>
+      </div>
+      <nav>
+        <ul class="nav" id="nav"></ul>
+      </nav>
+      <div class="sidebar__footer">CS381 / CS382 Project</div>
+    </aside>
+
+    <header class="topbar">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+      <div class="topbar__title" id="topbar-title">Dashboard</div>
+      <div class="user-chip">
+        <div class="avatar" id="user-avatar" aria-hidden="true"></div>
+        <div class="user-chip__meta">
+          <div class="user-chip__name" id="user-name"></div>
+          <div class="user-chip__role" id="user-role"></div>
+        </div>
+        <button class="btn btn--secondary btn--sm" id="logout-btn" type="button">Logout</button>
+      </div>
+    </header>
+
+    <main class="main" id="view" tabindex="-1" aria-live="polite"></main>
+
+    <footer class="footer">
+      &copy; 2026 YIC Insights &middot; Yanbu Industrial College &middot; Data Analytics and Visualization Web Application
+    </footer>
+  </div>
+
+  <div class="toast-container" id="toasts" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script src="assets/vendor/jquery.min.js"></script>
+  <script src="assets/vendor/chart.umd.js"></script>
+
+  <!-- Core -->
+  <script src="assets/js/core/config.js"></script>
+  <script src="assets/js/core/helpers.js"></script>
+  <script src="assets/js/core/ApiClient.js"></script>
+  <script src="assets/js/core/AuthManager.js"></script>
+  <script src="assets/js/core/Router.js"></script>
+
+  <!-- Models -->
+  <script src="assets/js/models/BaseModel.js"></script>
+  <script src="assets/js/models/User.js"></script>
+  <script src="assets/js/models/FeedbackItem.js"></script>
+  <script src="assets/js/models/TicketItem.js"></script>
+
+  <!-- Components -->
+  <script src="assets/js/components/Toast.js"></script>
+  <script src="assets/js/components/Modal.js"></script>
+  <script src="assets/js/components/FormValidator.js"></script>
+  <script src="assets/js/components/DataTable.js"></script>
+  <script src="assets/js/components/ChartFactory.js"></script>
+
+  <!-- Views -->
+  <script src="assets/js/views/BaseView.js"></script>
+  <script src="assets/js/views/AuthViews.js"></script>
+  <script src="assets/js/views/DashboardView.js"></script>
+  <script src="assets/js/views/ProfileView.js"></script>
+  <script src="assets/js/views/FeedbackViews.js"></script>
+  <script src="assets/js/views/TicketViews.js"></script>
+  <script src="assets/js/views/StaffViews.js"></script>
+  <script src="assets/js/views/AnalyticsView.js"></script>
+  <script src="assets/js/views/AdminViews.js"></script>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

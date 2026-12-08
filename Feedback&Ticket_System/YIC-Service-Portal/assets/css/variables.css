@@ -1,0 +1,47 @@
+/* Design tokens – palette taken from the Royal Commission / YIC logo */
+:root {
+  --blue-950: #081739;
+  --blue-900: #0b1f4d;
+  --blue-800: #12306e;
+  --blue-600: #1e4fb5;
+  --blue-100: #e3ebfb;
+  --purple-700: #5530b0;
+  --purple-600: #6a3fd0;
+  --purple-500: #7c55e0;
+  --purple-100: #ece6fb;
+  --cyan-500: #27b5ea;
+  --cyan-100: #dcf3fc;
+  --green-500: #2fc58a;
+  --green-100: #dbf6ea;
+  --amber-500: #f5a524;
+  --amber-100: #fdf0d5;
+  --red-500: #e5484d;
+  --red-100: #fde4e5;
+
+  --bg: #f3f5fb;
+  --surface: #ffffff;
+  --text: #1c2340;
+  --muted: #4f5878;
+  --border: #dfe3f0;
+
+  --gradient-brand: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-800) 45%, var(--purple-600) 100%);
+  --gradient-accent: linear-gradient(135deg, var(--purple-600), var(--blue-600));
+  --red-600: #c62828;
+  --green-600: #12805c;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 3px rgba(11, 31, 77, 0.08);
+  --shadow-md: 0 6px 20px rgba(11, 31, 77, 0.12);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --sidebar-width: 250px;
+  --topbar-height: 64px;
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}

@@ -1,0 +1,4 @@
+# Local overrides and secrets
+config/config.local.php
+database/.rootpass
+*.log
